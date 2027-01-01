@@ -1,0 +1,5 @@
+{
+    "variants": {
+        "": { "model": "snbt-nbt-manager:block/debug_block" }
+    }
+}

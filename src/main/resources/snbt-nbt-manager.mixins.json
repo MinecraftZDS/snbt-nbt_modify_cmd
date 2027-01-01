@@ -1,0 +1,18 @@
+{
+    "required": true,
+    "package": "com.snbt.nbt.cmd.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "mixins": [
+        "CommandManagerMixin",
+        "EntitySelectorOptionsMixin",
+        "EntitySelectorOptionsInvoker",
+        "EntityAccessor"
+    ],
+    "client": [
+        "SplashTextMixin",
+        "TitleScreenMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

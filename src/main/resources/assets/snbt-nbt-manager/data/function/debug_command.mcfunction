@@ -1,0 +1,1 @@
+tellraw @a {text: "模组加载了喵awa", color: "green"}

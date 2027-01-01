@@ -1,0 +1,34 @@
+{
+    "schemaVersion": 1,
+    "id": "snbt-nbt-manager",
+    "version": "${version}",
+    "name": "Snbt Modify cmd",
+    "description": "A Command for SNBT components",
+    "authors": [
+        "Castorice___(bilibili name)/MinecraftZDS(Minecraft name)"
+    ],
+    "contact": {},
+    "license": "CC0-1.0",
+    "icon": "assets/snbt-nbt-manager/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "com.snbt.nbt.cmd.SnbtModifyCmdMod"
+        ],
+        "client": [
+            "com.snbt.nbt.cmd.SnbtModifyClientMod"
+        ],
+        "modmenu": [
+            "com.snbt.nbt.cmd.integration.ModMenuIntegration"
+        ]
+    },
+    "mixins": [
+        "snbt-nbt-manager.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.19.3",
+        "minecraft": "~1.21.11",
+        "java": ">=21",
+        "fabric-api": "*"
+    }
+}
